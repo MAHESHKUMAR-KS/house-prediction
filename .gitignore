@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+venv/
+env/
+.env
+data/*.csv
+models/*.pkl
+mlruns/
+mlflow.db
+.DS_Store
+.ipynb_checkpoints/
